@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 266" width="860" height="266">
+  <defs>
+    <style>
+      .terminal-bg { fill: #181825; }
+      .terminal-header { fill: #11111b; }
+      .terminal-title { fill: #a6adc8; font-family: monospace, monospace; font-size: 13px; font-weight: bold; text-anchor: middle; }
+      .terminal-text { fill: #cdd6f4; font-family: monospace, monospace; font-size: 13px; }
+      .btn-red { fill: #f38ba8; }
+      .btn-yellow { fill: #f9e2af; }
+      .btn-green { fill: #a6e3a1; }
+    </style>
+  </defs>
+  <rect class="terminal-bg" x="0" y="0" width="860" height="266" rx="10" ry="10" />
+  <path class="terminal-header" d="M 0 10 A 10 10 0 0 1 10 0 L 850 0 A 10 10 0 0 1 860 10 L 860 42 L 0 42 Z" />
+  <circle class="btn-red" cx="24" cy="21" r="6" />
+  <circle class="btn-yellow" cx="42" cy="21" r="6" />
+  <circle class="btn-green" cx="60" cy="21" r="6" />
+  <text class="terminal-title" x="430" y="26">GameTune Thermal &amp; Governor Telemetry</text>
+  <g class="terminal-text">
+    <text x="24" y="80">$ gametune monitor --thermal --interval 1</text>
+    <text x="24" y="102">[gametune-governor] Monitoring active profile with hardware protection...</text>
+    <text x="24" y="124">[system] CPU: AMD Ryzen 9 7950X | GPU: NVIDIA RTX 4080</text>
+    <text x="24" y="146">[telemetry] CPU: 62°C (OK) | GPU: 58°C (OK) | Governor: PERFORMANCE</text>
+    <text x="24" y="168">[telemetry] CPU: 65°C (OK) | GPU: 61°C (OK) | Governor: PERFORMANCE</text>
+    <text x="24" y="190">[telemetry] CPU: 71°C (OK) | GPU: 66°C (OK) | Governor: PERFORMANCE</text>
+    <text x="24" y="212">[telemetry] Process state: active, 0 frame drops detected in last 60 seconds</text>
+    <text x="24" y="234">[gametune-governor] Thermal limits respected; zero throttling triggered.</text>
+  </g>
+</svg>

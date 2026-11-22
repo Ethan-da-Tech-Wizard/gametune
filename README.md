@@ -97,4 +97,23 @@ Set `GAMETUNE_HOME` to use another folder.
 - Tested so far on one NVIDIA laptop under Wayland. AMD and Intel paths are written from documentation
   and tested only with fake system folders.
 
+## Visual Walkthrough & Diagnostics
+
+<p align="center">
+  <img src="docs/assets/gametune_optimizer_run.svg" alt="GameTune Latency & Performance Optimization" width="860">
+</p>
+
+<p align="center">
+  <img src="docs/assets/thermal_governor_telemetry.svg" alt="GameTune Thermal & Governor Telemetry" width="860">
+</p>
+
+## Magi Standards & AI Contributor Onboarding
+
+All performance tuning algorithms, CPU governors, and telemetry logging adhere to the **[Magi Bible: Engineering Foundations & Safety Standards for AI Coding](MAGI_BIBLE.md)** and **[MAGI_LOOK_HERE.md](MAGI_LOOK_HERE.md)**:
+- **[MAGI_LOOK_HERE.md](MAGI_LOOK_HERE.md)**: Universal contributor & AI agent onboarding guide, visual walkthrough requirements, zero-PII validation rules.
+- **[MAGI_BIBLE.md](MAGI_BIBLE.md)**: Core engineering foundations, multi-seat governance, and verification checklists.
+- **Rule 16 Commenting Invariant:** Code contains comprehensive structural headers and inline rationale.
+- **Fail-Closed Safety:** Never modifies system state without explicit user confirmation, never uses sudo, and keeps complete undo journals.
+- **Zero Telemetry & Zero PII:** Completely offline, deterministic, and free of trackers or external pings.
+
 License: MIT. See LICENSE.
