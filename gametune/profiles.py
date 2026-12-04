@@ -37,7 +37,7 @@ from . import paths, thermal
 # forbids slashes, leading dots and anything else that could escape that
 # folder (path traversal) or confuse a shell.
 # Max 64 chars keeps file names well under common filesystem limits even after the ".launch.txt" suffix is added.
-GAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$")
+GAME_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,63}\Z")
 
 
 # Raised for every expected input problem, so cli.py can catch one type, print the message and exit non-zero without a traceback.
