@@ -1,4 +1,15 @@
+<p align="center">
+  <img src="docs/gametune-banner.svg" alt="gametune — Safe, Reversible Linux Gaming Tuner with Real MangoHud A/B Proof" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ethan-da-Tech-Wizard/gametune/actions/workflows/ci.yml"><img src="https://github.com/Ethan-da-Tech-Wizard/gametune/actions/workflows/ci.yml/badge.svg" alt="CI Status"></a>
+  <a href="https://github.com/Ethan-da-Tech-Wizard/gametune/releases/tag/v1.0.0"><img src="https://img.shields.io/badge/release-v1.0.0-22c55e?style=flat-square" alt="Release v1.0.0"></a>
+</p>
+
 # gametune
+
+> **In Plain English:** `gametune` helps Linux gamers smooth out stutter and frame drops using safe, one-click-reversible tweaks—never touching system files, never asking for `sudo`, and never phoning home. Every tweak is paired with real MangoHud before-and-after frame-time logs so you see honest proof of whether a change actually helped your PC.
 
 A small, honest helper for people whose PC struggles with games.
 

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="gametune: Safe, Reversible Linux Gaming Tuner with Real MangoHud A/B Proof">
+  <defs>
+    <!-- Dark Charcoal Gradient -->
+    <linearGradient id="bg-charcoal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#111620"/>
+      <stop offset="100%" stop-color="#171c26"/>
+    </linearGradient>
+
+    <!-- Subtle Telemetry Glows -->
+    <radialGradient id="glow-emerald" cx="84%" cy="55%" r="36%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#15803d" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-amber" cx="72%" cy="28%" r="28%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Area Fill Under Tuned Frame-Time Line -->
+    <linearGradient id="tuned-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <!-- Title Gradient -->
+    <linearGradient id="gt-title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="75%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#86efac"/>
+    </linearGradient>
+
+    <!-- Accent Bar Gradient -->
+    <linearGradient id="gt-accent-bar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+
+    <!-- Soft Glow Filter -->
+    <filter id="line-glow" x="-15%" y="-35%" width="130%" height="170%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="gt-clip">
+      <rect x="0" y="0" width="1200" height="260" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#gt-clip)">
+    <!-- Background -->
+    <rect x="0" y="0" width="1200" height="260" fill="url(#bg-charcoal)"/>
+    <rect x="0" y="0" width="1200" height="260" fill="url(#glow-emerald)"/>
+    <rect x="0" y="0" width="1200" height="260" fill="url(#glow-amber)"/>
+
+    <!-- Telemetry Frame-Time Panel (Right Side) -->
+    <g transform="translate(748, 34)">
+      <!-- Panel Container -->
+      <rect x="0" y="0" width="414" height="192" rx="12" fill="#0b0f16" fill-opacity="0.82" stroke="#263042" stroke-width="1"/>
+
+      <!-- Panel Header -->
+      <text x="16" y="24" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#94a3b8">MANGOHUD A/B FRAME-TIME (ms)</text>
+      <circle cx="322" cy="20" r="3.5" fill="#f59e0b"/>
+      <text x="330" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#fbbf24">BASE</text>
+      <circle cx="366" cy="20" r="3.5" fill="#22c55e"/>
+      <text x="374" y="23.5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#4ade80">TUNED</text>
+
+      <!-- Subtle Chart Gridlines -->
+      <g stroke="#1e293b" stroke-width="1">
+        <line x1="16" y1="46" x2="398" y2="46"/>
+        <line x1="16" y1="78" x2="398" y2="78"/>
+        <line x1="16" y1="110" x2="398" y2="110"/>
+        <line x1="16" y1="142" x2="398" y2="142"/>
+        <line x1="16" y1="170" x2="398" y2="170"/>
+      </g>
+
+      <!-- 16.6 ms Target Reference Line -->
+      <line x1="16" y1="138" x2="398" y2="138" stroke="#22c55e" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 4"/>
+
+      <!-- Baseline Spiky Frame-Time Sparkline (Amber) -->
+      <polyline
+        points="18,118 36,112 52,82 68,124 86,104 104,60 120,120 138,110 156,74 174,116 192,98 208,122 226,68 244,114 262,106 278,86 296,120 314,94 330,115 348,78 366,118 384,104 396,112"
+        fill="none"
+        stroke="#f59e0b"
+        stroke-width="2"
+        stroke-opacity="0.82"
+        stroke-linejoin="round"
+        stroke-linecap="round"/>
+
+      <!-- Tuned Smooth Frame-Time Area Fill (Green) -->
+      <polygon
+        points="18,140 44,137 70,139 96,136 122,138 148,137 174,139 200,136 226,138 252,137 278,138 304,136 330,138 356,137 382,138 396,137 396,170 18,170"
+        fill="url(#tuned-fill)"/>
+
+      <!-- Tuned Smooth Frame-Time Sparkline (Green) -->
+      <polyline
+        points="18,140 44,137 70,139 96,136 122,138 148,137 174,139 200,136 226,138 252,137 278,138 304,136 330,138 356,137 382,138 396,137"
+        fill="none"
+        stroke="#22c55e"
+        stroke-width="2.5"
+        stroke-linejoin="round"
+        stroke-linecap="round"
+        filter="url(#line-glow)"/>
+
+      <!-- Highlight Dots -->
+      <circle cx="104" cy="60" r="3" fill="#f59e0b"/>
+      <circle cx="226" cy="68" r="3" fill="#f59e0b"/>
+      <circle cx="396" cy="137" r="3.5" fill="#4ade80"/>
+
+      <!-- Bottom Telemetry Readout -->
+      <text x="16" y="184" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#64748b">VERDICT: <tspan fill="#4ade80" font-weight="700">IMPROVED</tspan> · 1% LOW STABILIZED</text>
+      <text x="398" y="184" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" fill="#94a3b8">16.6 ms TARGET</text>
+    </g>
+
+    <!-- Left Accent Bar -->
+    <rect x="52" y="54" width="4" height="152" rx="2" fill="url(#gt-accent-bar)"/>
+
+    <!-- Eyebrow Tag -->
+    <text x="74" y="72" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="2.2" fill="#4ade80">HONEST LINUX FRAME-TIME OPTIMIZER</text>
+
+    <!-- Main Title -->
+    <text x="72" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.2" fill="url(#gt-title-grad)">gametune</text>
+
+    <!-- Subtitle -->
+    <text x="74" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#cbd5e1">Safe, Reversible Linux Gaming Tuner with Real MangoHud A/B Proof</text>
+
+    <!-- Feature Pills -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="600">
+      <!-- Pill 1: No Sudo -->
+      <rect x="74" y="182" width="106" height="30" rx="15" fill="#161b22" fill-opacity="0.92" stroke="#22c55e" stroke-opacity="0.48" stroke-width="1"/>
+      <circle cx="91" cy="197" r="3.5" fill="#22c55e"/>
+      <text x="103" y="201" fill="#dcfce7">No Sudo</text>
+
+      <!-- Pill 2: Zero Telemetry -->
+      <rect x="192" y="182" width="152" height="30" rx="15" fill="#161b22" fill-opacity="0.92" stroke="#f59e0b" stroke-opacity="0.48" stroke-width="1"/>
+      <circle cx="209" cy="197" r="3.5" fill="#f59e0b"/>
+      <text x="221" y="201" fill="#fef3c7">Zero Telemetry</text>
+
+      <!-- Pill 3: Reversible Profiles -->
+      <rect x="356" y="182" width="186" height="30" rx="15" fill="#161b22" fill-opacity="0.92" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1"/>
+      <circle cx="373" cy="197" r="3.5" fill="#38bdf8"/>
+      <text x="385" y="201" fill="#e0f2fe">Reversible Profiles</text>
+    </g>
+
+    <!-- Subtle Outer Frame -->
+    <rect x="0.5" y="0.5" width="1199" height="259" rx="15.5" fill="none" stroke="#30363d" stroke-opacity="0.85" stroke-width="1"/>
+  </g>
+</svg>
